@@ -1,4 +1,4 @@
-const myname = Idowu_Testimony;
+const myname = "Idowu Testimony";
 const age = 21;
 const favoriteLanguage = "python & JavaScript ";
 
